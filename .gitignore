@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VSCode settings
+.vscode/
+
+# Logs
+*.log
+
+# Temp files
+temp_upload_image.jpg
+*.tmp
+
+# ML models not needed on GitHub
+clean_image_model_quantized.pth
+raw_tags.txt
+clean_tags.txt
+hashtags_corpus.txt
+merge.py
+readcsv.py
+01_social_data_integration.py
+02_harrison_image.py
+03_predict_hastags.py
+04_NLP_promtwithword.py
+
+# Ignore dataset for security
+combined_social_dataset.csv
+
+# Large embedding file (never upload)
+text_embeddings.npy
+
+# Training data formats
+*.npz

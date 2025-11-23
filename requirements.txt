@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+torch
+torchvision
+sentence-transformers
+pandas
+numpy
+scikit-learn
+Pillow
+tqdm
+python-multipart
